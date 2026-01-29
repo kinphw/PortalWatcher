@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.spec
+
+# Virtual Environments
+venv/
+env/
+.env
+
+# Playwright / Browsers
+test-results/
+playwright-report/
+blob-report/
+.playwright/
+
+# OS Specific
+.DS_Store
+Thumbs.db
